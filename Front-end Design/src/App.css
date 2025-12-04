@@ -1,0 +1,120 @@
+/* Global */
+body {
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Wrapper */
+.wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Card Box */
+.todo-box {
+  width: 420px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  color: #2d3954;
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+/* Input Area */
+.input-area {
+  display: flex;
+  gap: 12px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #dce3f0;
+  font-size: 16px;
+  color: #333;
+  transition: 0.25s;
+}
+
+.input-area input:focus {
+  border-color: #4a63e7;
+}
+
+/* Add Button */
+.add-btn {
+  width: 45px;
+  border-radius: 10px;
+  background: #4a63e7;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+}
+
+.add-btn:hover {
+  background: #3a52d9;
+  transform: scale(1.08);
+}
+
+/* Todo Items */
+.todo-items {
+  list-style: none;
+  padding: 0;
+  margin-top: 18px;
+}
+
+/* Todo Card */
+.todo-card {
+  background: #f7f9fc;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #2d3954;
+  font-size: 17px;
+  border-left: 5px solid #4a63e7;
+  transition: 0.25s;
+}
+
+.todo-card:hover {
+  background: #eef3ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(74, 99, 231, 0.15);
+}
+
+/* Delete Button */
+.del-btn {
+  background: transparent;
+  border: none;
+  color: #ff4a4a;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.del-btn:hover {
+  color: #ff1d1d;
+  transform: scale(1.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 460px) {
+  .todo-box {
+    width: 90%;
+  }
+}
